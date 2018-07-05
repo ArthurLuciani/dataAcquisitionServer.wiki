@@ -56,8 +56,9 @@ sudo journalctl -xe
 ```
 to see went what went wrong.
 
-### 'Uninstalling'
+### Uninstalling
 To disable a service just use
 ```
 sudo systemctl disable photonServerDeamon
 ```
+Note that the service file will not be deleted.
